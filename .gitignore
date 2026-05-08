@@ -1,0 +1,6 @@
+rag_db/
+research_papers/
+research_papers.zip
+__pycache__/
+*.pyc
+.env
